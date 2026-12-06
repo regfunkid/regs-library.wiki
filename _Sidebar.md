@@ -1,5 +1,5 @@
 # Quick Menu
 ## Setup
-#### [[Reglib Namespace]]
+#### [[Reglib Namespace Setup]]
 #### [[Adding Functions]]
 ## Features
