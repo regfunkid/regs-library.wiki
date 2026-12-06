@@ -4,4 +4,4 @@ This wiki has some handy documentation on how to utilize Reg's Library for your 
 
 If you want to get it for yourself, you can do so [here on Modrinth](https://modrinth.com/datapack/regs-library). (Also available on CurseForge, but I recommend using Modrinth instead!)
 
-To get started, use the sidebar to navigate to the "Datapack Setup" page.
+To get started, use the sidebar to navigate to the "Reglib Namespace Setup" page.
