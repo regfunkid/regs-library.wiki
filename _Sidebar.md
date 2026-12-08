@@ -5,5 +5,5 @@
 #### [[Setting Up Item Giver]]
 ## Features
 
-## Versions
+## Changelogs
 #### [[v1.0]] <--- Current
