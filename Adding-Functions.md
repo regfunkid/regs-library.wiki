@@ -11,6 +11,7 @@ First, either open or create a `function` folder. If you're confused, it would l
 
 Inside of `function`, create a new `reglib` subfolder. Inside of that is where the following files go!
 
+### Function Setup
 #### `all_good.json`
 Runs when everything goes ok. Hey look, that's what it says in the file too! :)
 <br> It adds one point to the `world` scoreboard (a dummy player representing the world loaded) so Reg's Library can add everything up and display the number of loaded packs correctly. So don't change this, please!
