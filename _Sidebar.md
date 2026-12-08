@@ -1,4 +1,5 @@
 # Quick Menu
+[[Home]]
 ## Setup
 #### [[Reglib Namespace Setup]]
 #### [[Adding Functions]]
